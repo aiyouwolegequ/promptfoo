@@ -2,6 +2,8 @@
 
 React-based web UI using Vite + TypeScript. Separate workspace from main codebase.
 
+See the [UI guidelines](UI_GUIDELINES.md) for interface design conventions.
+
 ## CRITICAL: Use callApi()
 
 **NEVER use `fetch()` directly. ALWAYS use `callApi()`:**
